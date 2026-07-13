@@ -1,72 +1,73 @@
+
 # <img src="https://readme-typing-svg.herokuapp.com?font=Segoe+UI&weight=700&size=32&pause=3000&color=FFFFFF&vCenter=true&width=630&lines=Hi+there!+I'm+Ridho+Gustiawan" alt="Hi there! I'm Ridho Gustiawan" valign="middle" /> 👋
 
-### IT Support | Computer Operator | GIS & Remote Sensing Specialist
+### Geospatial Developer | Data Analyst | Open Source Contributor
 
-*Bridging the gap between system infrastructure, data operations, and advanced spatial analysis.*
+*Building innovative solutions at the intersection of data, geography, and technology.*
 
----
+<!-- 
+Add your profile stats here! Ganti YOUR_USERNAME dengan username GitHub Anda.
+<img src="https://komarev.com/ghpvc/?username=YOUR_USERNAME&label=Profile%20Views&color=10b981&style=flat-square" alt="Views" valign="middle" /> 
+<img src="https://img.shields.io/github/stars/YOUR_USERNAME?style=flat-square&color=10b981&label=Total%20Stars" alt="Stars" valign="middle" /> 
+-->
 
+<div align="left">
+  <a href="https://linkedin.com/in/your-linkedin-profile"><img src="https://img.shields.io/badge/LinkedIn-0077B5?style=flat-square&logo=linkedin&logoColor=white" alt="LinkedIn" /></a>
+  <a href="mailto:your-email@gmail.com"><img src="https://img.shields.io/badge/Email-D14836?style=flat-square&logo=gmail&logoColor=white" alt="Email" /></a>
+  <a href="https://medium.com/@your-medium-username"><img src="https://img.shields.io/badge/Medium-12100E?style=flat-square&logo=medium&logoColor=white" alt="Medium" /></a>
+  <a href="https://www.kaggle.com/your-kaggle-username"><img src="https://img.shields.io/badge/Kaggle-20BEFF?style=flat-square&logo=kaggle&logoColor=white" alt="Kaggle" /></a>
+  <!-- Tambah atau hapus tautan sosial sesuai kebutuhan -->
+</div>
+
+<br>
 ## 👨‍💻 About Me
 
-I am a technical specialist with a dual focus: maintaining robust IT operations and conducting precise spatial data analysis. Experienced in managing hardware/software systems, optimizing Windows environments, and performing advanced geospatial workflows—ranging from shapefile editing to cloud-based remote sensing and ecosystem services modeling. I focus on creating structured, automated, and efficient workflows to solve practical operational and data challenges.
+I am a passionate developer and data analyst with a strong interest in geospatial technology. My focus is on leveraging programming and data science to solve real-world environmental and social challenges. I enjoy working with open-source tools, building community-driven projects, and continuously learning new technologies.
 
 ---
 
-## 🚀 My Tech Stack & Skills
-
-<img align="right" height="150" src="https://i.imgflip.com/65efzo.gif" alt="Coding GIF" />
+## 🚀 My Tech Stack
 
 | Category | Tools & Technologies |
 | :--- | :--- |
-| **GIS & Remote Sensing** | <img src="https://img.shields.io/badge/QGIS-589632?style=flat-square&logo=qgis&logoColor=white" /> <img src="https://img.shields.io/badge/ArcGIS_Pro-E67E22?style=flat-square&logo=arcgis&logoColor=white" /> <img src="https://img.shields.io/badge/Google_Earth_Engine-4285F4?style=flat-square&logo=googleearth&logoColor=white" /> <img src="https://img.shields.io/badge/InVEST_Models-2ECC71?style=flat-square&logo=naturalcapitalproject&logoColor=white" /> <img src="https://img.shields.io/badge/Google_My_Maps-4285F4?style=flat-square&logo=googlemaps&logoColor=white" /> |
-| **Data Science & Programming** | <img src="https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white" /> <img src="https://img.shields.io/badge/R-276DC3?style=flat-square&logo=r&logoColor=white" /> <img src="https://img.shields.io/badge/Google_Colab-F9AB00?style=flat-square&logo=googlecolab&logoColor=white" /> <img src="https://img.shields.io/badge/Excel-217346?style=flat-square&logo=microsoftexcel&logoColor=white" /> |
-| **IT Support & Systems** | <img src="https://img.shields.io/badge/Windows_11-0078D4?style=flat-square&logo=windows&logoColor=white" /> `Troubleshooting` `OS Optimization` `RAM & DirectX Configuration` `Hardware Maintenance` |
-| **Data & Operations** | `Biometric Systems` `Automated Attendance Flow` `Data Entry Automation` |
-| **Version Control** | <img src="https://img.shields.io/badge/Git-F05032?style=flat-square&logo=git&logoColor=white" /> <img src="https://img.shields.io/badge/GitHub-181717?style=flat-square&logo=github&logoColor=white" /> |
-
-<br>
-
-### 🛠️ Core Technologies Used
-<div align="left">
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/python/python-original.svg" height="30" alt="python logo" />
-  <img width="12" />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/windows8/windows8-original.svg" height="30" alt="windows logo" />
-  <img width="12" />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/git/git-original.svg" height="30" alt="git logo" />
-</div>
+| **Languages** | <img src="https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white" /> <img src="https://img.shields.io/badge/R-276DC3?style=flat-square&logo=r&logoColor=white" /> <img src="https://img.shields.io/badge/JavaScript-F7DF1E?style=flat-square&logo=javascript&logoColor=black" /> |
+| **Data Science & ML** | <img src="https://img.shields.io/badge/Pandas-150458?style=flat-square&logo=pandas&logoColor=white" /> <img src="https://img.shields.io/badge/NumPy-013243?style=flat-square&logo=numpy&logoColor=white" /> <img src="https://img.shields.io/badge/Scikit--Learn-F7931E?style=flat-square&logo=scikit-learn&logoColor=white" /> <img src="https://img.shields.io/badge/Tidyverse-276DC3?style=flat-square&logo=r&logoColor=white" /> <img src="https://img.shields.io/badge/Matplotlib-11557c?style=flat-square&logo=python&logoColor=white" /> <img src="https://img.shields.io/badge/ggplot2-276DC3?style=flat-square&logo=r&logoColor=white" /> |
+| **Geospatial** | <img src="https://img.shields.io/badge/QGIS-589632?style=flat-square&logo=qgis&logoColor=white" /> <img src="https://img.shields.io/badge/Google_Earth_Engine-4285F4?style=flat-square&logo=googleearth&logoColor=white" /> <img src="https://img.shields.io/badge/Rasterio-10b981?style=flat-square&logo=python&logoColor=white" /> <img src="https://img.shields.io/badge/GeoPandas-139e53?style=flat-square&logo=python&logoColor=white" /> <img src="https://img.shields.io/badge/Terra-4caf50?style=flat-square&logo=r&logoColor=white" /> |
+| **Tools & Platforms** | <img src="https://img.shields.io/badge/Git-F05032?style=flat-square&logo=git&logoColor=white" /> <img src="https://img.shields.io/badge/Docker-2496ED?style=flat-square&logo=docker&logoColor=white" /> <img src="https://img.shields.io/badge/RStudio-75AADB?style=flat-square&logo=RStudio&logoColor=white" /> <img src="https://img.shields.io/badge/Jupyter-F37626?style=flat-square&logo=jupyter&logoColor=white" /> |
 
 ---
 
-## 💼 Core Competencies
+## 🌟 Featured Projects
 
-- **Advanced Geospatial Analysis:** Processing cloud-based satellite imagery using Google Earth Engine, executing ecosystem services modeling with InVEST, and performing vector/raster analysis across QGIS and ArcGIS Pro.
-- **Spatial Data Programming:** Leveraging Python (via Google Colab) and R for spatial data manipulation, coordinate tracking automation, and preparing active map layers to meet rigorous technical requirements.
-- **IT Systems Optimization:** Configuring system performance parameters, managing desktop/network troubleshooting, and lowering background RAM usage to ensure smooth execution of heavy geospatial applications.
-- **Data Workflow Innovation:** Designing functional transitions from manual systems to automated, biometrics-based tracking to improve data integrity and processing speeds.
+### 🧩 Project Title 1: Awesome QGIS Plugin
+- **Description:** A brief but compelling description of your project. Explain the problem it solves and its key features.
+- **Link:** **Repository**
+- **Tech:** `Python`, `PyQGIS`, `PyQt5`
 
----
+### 🛰️ Project Title 2: Cloud-Based Analysis App
+- **Description:** Describe this web application. What data does it use? What analysis can users perform?
+- **Link:** **Live App | Repository**
+- **Tech:** `JavaScript`, `Google Earth Engine API`
 
-## 📊 GitHub Contributions & Stats
-
-<div align="center">
-  <img src="https://raw.githubusercontent.com/rdhgstwn/rdhgstwn/stats-output/stats.svg?hide_title=false&hide_rank=false&show_icons=true&include_all_commits=true&count_private=true&disable_animations=false&theme=dracula&locale=en&hide_border=false" height="150" alt="stats graph" />
-  <img src="https://raw.githubusercontent.com/rdhgstwn/rdhgstwn/languages-output/languages.svg?locale=en&hide_title=false&layout=compact&card_width=320&langs_count=5&theme=dracula&hide_border=false" height="150" alt="languages graph" />
-</div>
-
-<br>
-
-<div align="center">
-  <img src="https://raw.githubusercontent.com/rdhgstwn/rdhgstwn/snake-output/snake.svg" alt="Snake animation" />
-</div>
+### 🌳 Project Title 3: Machine Learning Model for X
+- **Description:** Explain the goal of this ML project. What kind of model did you build and what was the outcome?
+- **Link:** **Repository**
+- **Tech:** `Python`, `Scikit-learn`, `Pandas`
 
 ---
 
-## 🌐 Connect With Me
+## 💼 Professional Experience
 
-<div align="left">
-  <a href="mailto:your-email@gmail.com"><img src="https://img.shields.io/static/v1?message=Gmail&logo=gmail&label=&color=D14836&logoColor=white&labelColor=&style=for-the-badge" height="35" alt="gmail logo" /></a>
-  <a href="https://linkedin.com/in/your-linkedin-profile"><img src="https://img.shields.io/static/v1?message=LinkedIn&logo=linkedin&label=&color=0077B5&logoColor=white&labelColor=&style=for-the-badge" height="35" alt="linkedin logo" /></a>
-  <a href="https://instagram.com/your-instagram"><img src="https://img.shields.io/static/v1?message=Instagram&logo=instagram&label=&color=E4405F&logoColor=white&labelColor=&style=for-the-badge" height="35" alt="instagram logo" /></a>
-</div>
+- **Lead Geospatial Analyst** @ Company Name *(YYYY–Present)*
+- **Data Scientist** @ Another Company *(YYYY–YYYY)*
+- **Research Assistant** @ University Name *(YYYY–YYYY)*
 
-<br clear="both">
+---
+
+## 🌱 Current Interests
+
+- Exploring advanced machine learning for satellite image analysis.
+- Developing interactive web maps and data dashboards.
+- Contributing to open-source geospatial software.
+- Automating complex GIS workflows with Python.
+- Climate change modeling and impact assessment.
