@@ -1,5 +1,3 @@
-<img width="1280" height="320" alt="Header Banner" src="https://github.com/user-attachments/assets/aab9ca39-dc89-4d95-8e0d-5b2dcb4b6073" />
-
 # <img src="https://readme-typing-svg.herokuapp.com?font=Segoe+UI&weight=700&size=32&pause=3000&color=FFFFFF&vCenter=true&width=630&lines=Hi+there!+I'm+Ridho+Gustiawan" alt="Hi there! I'm Ridho Gustiawan" valign="middle" /> 👋
 
 ### IT Support | Computer Operator | GIS & Remote Sensing Specialist
