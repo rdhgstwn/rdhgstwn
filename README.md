@@ -1,10 +1,14 @@
+<img width="1280" height="320" alt="Header Banner" src="https://github.com/user-attachments/assets/aab9ca39-dc89-4d95-8e0d-5b2dcb4b6073" />
+
+# <img src="https://readme-typing-svg.herokuapp.com?font=Segoe+UI&weight=700&size=32&pause=3000&color=FFFFFF&vCenter=true&width=630&lines=Hi+there!+I'm+Ridho+Gustiawan" alt="Hi there! I'm Ridho Gustiawan" valign="middle" /> 👋
+
 ### IT Support | Computer Operator | GIS & Remote Sensing Specialist
 
 *Bridging the gap between system infrastructure, data operations, and advanced spatial analysis.*
 
 <div align="left">
   <a href="https://linkedin.com/in/your-linkedin-profile"><img src="https://img.shields.io/badge/LinkedIn-0077B5?style=flat-square&logo=linkedin&logoColor=white" alt="LinkedIn" /></a>
-  <a href="mailto:rdhgstwnn18@gmail.com"><img src="https://img.shields.io/badge/Email-D14836?style=flat-square&logo=gmail&logoColor=white" alt="Email" /></a>
+  <a href="mailto:your-email@gmail.com"><img src="https://img.shields.io/badge/Email-D14836?style=flat-square&logo=gmail&logoColor=white" alt="Email" /></a>
 </div>
 
 <br>
