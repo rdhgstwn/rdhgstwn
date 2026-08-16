@@ -1,9 +1,15 @@
 <div align="center">
+  <img src="https://user-images.githubusercontent.com/74038190/221352987-68da234d-4d62-4e9d-9d7f-098dc657c2dc.gif" alt="Data & Spatial Analysis Animation" height="180em" width="100%" />
+</div>
+
+---
+
+<div align="center">
   <img src="https://user-images.githubusercontent.com/74038190/212284100-561aa473-3905-4a80-b561-0d28506553ee.gif" alt="Top Line" width="100%" />
 </div>
 
 <div align="left">
-  <img src="https://readme-typing-svg.herokuapp.com?font=Consolas&weight=500&size=18&pause=3000&color=10B981&center=true&vCenter=true&width=600&lines=%3E_+mapping+the+earth%2C+optimizing+the+systems...;%3E_+solving+spatial+problems+one+code+at+a+time..." alt="Typing Console" style="max-width: 100%;" />
+  <img src="https://readme-typing-svg.herokuapp.com?font=Consolas&weight=500&size=18&pause=3000&color=10B981&center=true&vCenter=true&width=700&lines=%3E_+GIS+%2F+Remote+Sensing+Analyst;%3E_+mapping+the+earth%2C+one+pixel+at+a+time...;%3E_+turning+raw+geospatial+data+into+decisions..." alt="Typing Console" style="max-width: 100%;" />
 </div>
 
 <img src="https://readme-typing-svg.herokuapp.com?font=Segoe+UI&weight=700&size=32&pause=3000&color=10B981&vCenter=true&width=630&lines=Hi+there%21+I%27m+Ridho+Gustiawan" alt="Hi there! I'm Ridho Gustiawan" valign="middle" style="max-width: 100%;" />
@@ -14,7 +20,7 @@
 </p>
 
 <p align="left">
-  Building innovative solutions at the intersection of data, geography, and technology
+  GIS / Remote Sensing Analyst — turning raw spatial & satellite data into maps, dashboards, and decisions
 </p>
 
 <div align="left">
@@ -28,10 +34,11 @@
 
 ## 👨‍💻 About Me
 
-- 🛠️ Maintaining robust **IT infrastructure & operations**, specializing in system troubleshooting and hardware/network maintenance.
-- ⚙️ Optimizing **OS environments** (Windows/Linux) and implementing efficient, automated data workflows.
-- 🔭 Performing advanced **geospatial analysis** across vector/raster manipulation, cloud-based remote sensing, and spatial modeling.
-- 🧠 Focus on creating structured solutions to solve practical operational, network, and data challenges.
+- 🛰️ **GIS & Remote Sensing Analyst** with hands-on experience across **ArcGIS Pro, QGIS, and Google Earth Engine** — from field data collection to interactive WebGIS publication.
+- 🌍 Working on **land cover change analysis, disaster risk mapping, and carbon stock estimation** using satellite imagery (Sentinel-2, Landsat) and spatial modeling.
+- 🗺️ Skilled at the full geospatial workflow: field GPS data acquisition (Avenza Maps) → spatial data processing (digitizing, overlay, attribute management) → cartographic map layout → interactive WebGIS deployment (qgis2web/Leaflet).
+- 📊 Comfortable translating spatial analysis results into technical reports and scientific articles to support data-driven decision making.
+- ⚙️ Supported by a solid IT infrastructure background (networking, CCTV, IP PBX) — useful for fieldwork logistics and remote data operations.
 
 ---
 
@@ -51,7 +58,8 @@
         <img src="https://img.shields.io/badge/QGIS-589632?style=flat-square&logo=qgis&logoColor=white" />
         <img src="https://img.shields.io/badge/ArcGIS_Pro-E26B00?style=flat-square&logo=arcgis&logoColor=white" />
         <img src="https://img.shields.io/badge/Google_Earth_Engine-287AE5?style=flat-square&logo=googleearth&logoColor=white" />
-        <img src="https://img.shields.io/badge/GeoLibre-008080?style=flat-square&logoColor=white" />
+        <img src="https://img.shields.io/badge/Avenza_Maps-1F8A70?style=flat-square&logoColor=white" />
+        <img src="https://img.shields.io/badge/qgis2web-589632?style=flat-square&logo=qgis&logoColor=white" />
       </td>
     </tr>
     <tr>
@@ -62,6 +70,7 @@
         <img src="https://img.shields.io/badge/GDAL-006400?style=flat-square&logoColor=white" />
         <img src="https://img.shields.io/badge/Shapely-2B5B84?style=flat-square&logoColor=white" />
         <img src="https://img.shields.io/badge/Folium-77B829?style=flat-square&logo=python&logoColor=white" />
+        <img src="https://img.shields.io/badge/Leaflet-199900?style=flat-square&logo=leaflet&logoColor=white" />
       </td>
     </tr>
     <tr>
@@ -69,10 +78,9 @@
       <td>
         <img src="https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white" />
         <img src="https://img.shields.io/badge/R-276DC3?style=flat-square&logo=r&logoColor=white" />
+        <img src="https://img.shields.io/badge/JavaScript-F7DF1E?style=flat-square&logo=javascript&logoColor=black" />
         <img src="https://img.shields.io/badge/Pandas-150458?style=flat-square&logo=pandas&logoColor=white" />
         <img src="https://img.shields.io/badge/NumPy-013243?style=flat-square&logo=numpy&logoColor=white" />
-        <img src="https://img.shields.io/badge/Matplotlib-11557C?style=flat-square&logoColor=white" />
-        <img src="https://img.shields.io/badge/Seaborn-3776AB?style=flat-square&logo=seaborn&logoColor=white" />
         <img src="https://img.shields.io/badge/Scikit--Learn-F7931E?style=flat-square&logo=scikitlearn&logoColor=white" />
         <img src="https://img.shields.io/badge/Excel-217346?style=flat-square&logo=microsoftexcel&logoColor=white" />
       </td>
@@ -86,7 +94,7 @@
       </td>
     </tr>
     <tr>
-      <td><b>IT Infrastructure & Operations</b></td>
+      <td><b>IT Infrastructure & Support</b></td>
       <td>
         <img src="https://img.shields.io/badge/Windows-0078D6?style=flat-square&logo=windows&logoColor=white" />
         <img src="https://img.shields.io/badge/Linux-FCC624?style=flat-square&logo=linux&logoColor=black" />
@@ -94,8 +102,6 @@
         <img src="https://img.shields.io/badge/Network_LAN-003B5C?style=flat-square&logoColor=white" />
         <img src="https://img.shields.io/badge/CCTV_Systems-333333?style=flat-square&logoColor=white" />
         <img src="https://img.shields.io/badge/IP_PBX-00A4E4?style=flat-square&logoColor=white" />
-        <img src="https://img.shields.io/badge/Troubleshooting-FF4500?style=flat-square&logoColor=white" />
-        <img src="https://img.shields.io/badge/Hardware_Maintenance-555555?style=flat-square&logoColor=white" />
       </td>
     </tr>
     <tr>
@@ -112,9 +118,22 @@
 
 ---
 
+<div align="center">
+
+### 🛰️ Live GIS / Remote Sensing Apps
+
+| Project | Live App |
+| :--- | :--- |
+| 🌍 **GEE App — Spatial Analysis Dashboard** | [ee-rdhgstwnn18.projects.earthengine.app](https://ee-rdhgstwnn18.projects.earthengine.app) |
+| 🗺️ **WebGIS — TNGHS Gunung Bunder II Trail Map** | [webgis-tnghs-gunung-bunder-ii.vercel.app](https://webgis-tnghs-gunung-bunder-ii.vercel.app) |
+
+</div>
+
+---
+
 <p align="left">
   <a href="https://github.com/rdhgstwn">
-    <img height="150em" src="https://github-readme-stats-eight-theta.vercel.app/api/top-langs/?username=rdhgstwn&langs_count=8&layout=compact&theme=default&border_radius=10" alt="Top Languages" />
+    <img height="150em" src="https://github-readme-stats-eight-theta.vercel.app/api/top-langs/?username=rdhgstwn&langs_count=8&layout=compact&theme=default&border_radius=10" width="100%" alt="Top Languages" />
   </a>
 </p>
 
@@ -126,17 +145,26 @@
 | :--- |
 | 🛰️ **[SpectraMap-Engine](https://github.com/rdhgstwn/SpectraMap-Engine)**<br><br>A mobile-responsive Google Earth Engine dashboard for advanced geospatial analysis. Seamlessly process Sentinel-2 & Landsat imagery with 40+ spectral indices and real-time area statistics.<br><br><b>Tech Stack:</b> JavaScript • Earth Engine API |
 | 🌍 **[Spatial-Distribution-Bogor](https://github.com/rdhgstwn/Spatial-Distribution-Bogor)**<br><br>WebGIS application visualizing the spatial distribution dynamics of Land Use, LST, and THI in Bogor City (2004, 2014, 2024) based on published scientific research.<br><br><b>Tech Stack:</b> JavaScript • Earth Engine API |
+| 🌲 **[webgis-tnghs-gunung-bunder-II](https://github.com/rdhgstwn/webgis-tnghs-gunung-bunder-II)**<br><br>An interactive WebGIS for tourist attractions, trails, and accommodations in Mount Halimun Salak National Park (Gunung Bunder II Block) — built from 2023 field survey data (GPS trail mapping, Avenza Maps).<br><br><b>Tech Stack:</b> JavaScript • Leaflet.js • GeoJSON |
+| 🌡️ **[Landsat-8-LST-Explorer](https://github.com/rdhgstwn/Landsat-8-LST-Explorer)**<br><br>Interactive GEE App to compute, visualize, and export Land Surface Temperature (°C) from Landsat 8 imagery, with automatic zonal statistics and charts. Bilingual (EN/ID).<br><br><b>Tech Stack:</b> JavaScript • Earth Engine API |
+| 🛰️ **[Sentinel-2-Land-Cover-Classifier](https://github.com/rdhgstwn/Sentinel-2-Land-Cover-Classifier)**<br><br>Supervised land cover classification GEE App using Sentinel-2A imagery with Random Forest, Gradient Tree Boost, and SVM — complete with spectral indices, accuracy assessment, and automatic area statistics.<br><br><b>Tech Stack:</b> JavaScript • Earth Engine API |
+| 🌏 **[MapBiomas-Indonesia-LULC-Explorer](https://github.com/rdhgstwn/MapBiomas-Indonesia-LULC-Explorer)**<br><br>GEE App to visualize and export Indonesia's land use/land cover data (2000–2025) from MapBiomas Indonesia Collection 4, with automatic area statistics per class.<br><br><b>Tech Stack:</b> JavaScript • Earth Engine API |
 
 </div>
 
 ---
 
-<p align="center">
-  <img src="https://raw.githubusercontent.com/czl9707/gh-space-shooter/main/example.gif" alt="Space shooter contribution graph" style="max-width: 100%;" />
-</p>
+### 📌 Experience Highlights
+
+- **Research Analyst Assistant (GIS/Remote Sensing)** — *Remote, Jun 2026–Present*: land cover change analysis, disaster risk mapping, and carbon stock estimation using ArcGIS Pro, QGIS, and Google Earth Engine; developed and published a live GEE App.
+- **GIS & WebGIS Developer** — *Balai TN Gunung Halimun Salak (TNGHS), Jun–Aug 2023*: mapped 23 tourist trail objects via GPS field survey (Avenza Maps), processed spatial data in QGIS, and published an interactive WebGIS with qgis2web/Leaflet.
+
+🎓 **S1 Teknik Informatika, Peminatan Geospatial Information Technology** — Universitas Ibn Khaldun Bogor (2020–2025)
+
+---
 
 <div align="left">
-  <img src="https://readme-typing-svg.herokuapp.com?font=Consolas&weight=500&size=18&pause=3000&color=10B981&center=true&vCenter=true&width=600&lines=%3E_+mapping+the+earth%2C+optimizing+the+systems...;%3E_+solving+spatial+problems+one+code+at+a+time..." alt="Typing Console" style="max-width: 100%;" />
+  <img src="https://readme-typing-svg.herokuapp.com?font=Consolas&weight=500&size=18&pause=3000&color=10B981&center=true&vCenter=true&width=700&lines=%3E_+GIS+%2F+Remote+Sensing+Analyst;%3E_+mapping+the+earth%2C+one+pixel+at+a+time...;%3E_+turning+raw+geospatial+data+into+decisions..." alt="Typing Console" style="max-width: 100%;" />
 </div>
 
 <div align="center">
