@@ -9,7 +9,6 @@
     <a href="https://www.linkedin.com/in/rdhgstwn"><img src="https://img.shields.io/badge/LinkedIn-0077B5?style=flat-square&logo=linkedin&logoColor=white" alt="LinkedIn" /></a>
     <a href="mailto:rdhgstwnn18@gmail.com"><img src="https://img.shields.io/badge/Email-D14836?style=flat-square&logo=gmail&logoColor=white" alt="Email" /></a>
     <a href="https://www.instagram.com/rdhgstwn"><img src="https://img.shields.io/badge/Instagram-E4405F?style=flat-square&logo=instagram&logoColor=white" alt="Instagram" /></a>
-    <a href="https://tiktok.com/@rdhgstwn"><img src="https://img.shields.io/badge/TikTok-000000?style=flat-square&logo=tiktok&logoColor=white" alt="TikTok" /></a>
     <img src="https://komarev.com/ghpvc/?username=rdhgstwn&label=Profile%20Views&color=10b981&style=flat-square" alt="Profile Views" />
     <img src="https://img.shields.io/github/stars/rdhgstwn?style=flat-square&color=10b981&label=Total%20Stars" alt="Total Stars" />
   </p>
@@ -158,11 +157,6 @@ Reusable `SKILL.md` toolkits & verification scripts for Antigravity, Claude Code
 ---
 
 <div align="center">
-  <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="https://github-profile-summary-cards.vercel.app/api/cards/stats?username=rdhgstwn&theme=github_dark" />
-    <source media="(prefers-color-scheme: light)" srcset="https://github-profile-summary-cards.vercel.app/api/cards/stats?username=rdhgstwn&theme=default" />
-    <img height="180" src="https://github-profile-summary-cards.vercel.app/api/cards/stats?username=rdhgstwn&theme=github_dark" alt="GitHub Stats" />
-  </picture>
   <picture>
     <source media="(prefers-color-scheme: dark)" srcset="https://github-profile-summary-cards.vercel.app/api/cards/repos-per-language?username=rdhgstwn&theme=github_dark" />
     <source media="(prefers-color-scheme: light)" srcset="https://github-profile-summary-cards.vercel.app/api/cards/repos-per-language?username=rdhgstwn&theme=default" />
