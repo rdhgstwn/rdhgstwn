@@ -158,7 +158,14 @@ Reusable `SKILL.md` toolkits & verification scripts for Antigravity, Claude Code
 ---
 
 <div align="center">
-  <a href="https://github.com/rdhgstwn">
-    <img height="165" src="https://github-readme-stats-eight-theta.vercel.app/api/top-langs/?username=rdhgstwn&langs_count=8&layout=compact&theme=transparent&hide_border=true&title_color=10b981&text_color=94a3b8" alt="Top Languages" />
-  </a>
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="https://github-profile-summary-cards.vercel.app/api/cards/stats?username=rdhgstwn&theme=github_dark" />
+    <source media="(prefers-color-scheme: light)" srcset="https://github-profile-summary-cards.vercel.app/api/cards/stats?username=rdhgstwn&theme=default" />
+    <img height="180" src="https://github-profile-summary-cards.vercel.app/api/cards/stats?username=rdhgstwn&theme=github_dark" alt="GitHub Stats" />
+  </picture>
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="https://github-profile-summary-cards.vercel.app/api/cards/repos-per-language?username=rdhgstwn&theme=github_dark" />
+    <source media="(prefers-color-scheme: light)" srcset="https://github-profile-summary-cards.vercel.app/api/cards/repos-per-language?username=rdhgstwn&theme=default" />
+    <img height="180" src="https://github-profile-summary-cards.vercel.app/api/cards/repos-per-language?username=rdhgstwn&theme=github_dark" alt="Top Languages by Repo" />
+  </picture>
 </div>
