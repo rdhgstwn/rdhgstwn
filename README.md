@@ -3,7 +3,7 @@
 
   <h1>Hi, I'm Ridho Gustiawan</h1>
 
-  <img src="https://readme-typing-svg.herokuapp.com?font=JetBrains+Mono&weight=500&size=15&pause=2500&color=10B981&center=true&vCenter=true&width=680&lines=%3E_+GIS+%26+Remote+Sensing+Analyst+%7C+Web+Developer;%3E_+QGIS+%7C+ArcGIS+Pro+%7C+Google+Earth+Engine+%7C+WebGIS;%3E_+Laravel+%7C+Vue+3+%7C+Inertia.js+%7C+TypeScript+%7C+Tailwind+CSS" alt="Typing Tagline" />
+  <img src="https://readme-typing-svg.herokuapp.com?font=JetBrains+Mono&weight=500&size=15&pause=2500&color=10B981&center=true&vCenter=true&width=680&lines=%3E_+GIS+%26+Remote+Sensing+Analyst+%7C+Software+and+AI+Workflow+Engineer;%3E_+QGIS+%7C+ArcGIS+Pro+%7C+Google+Earth+Engine+%7C+WebGIS;%3E_+Laravel+%7C+Vue+3+%7C+Inertia.js+%7C+TypeScript+%7C+Tailwind+CSS" alt="Typing Tagline" />
 
   <p>
     <a href="https://www.linkedin.com/in/rdhgstwn"><img src="https://img.shields.io/badge/LinkedIn-0077B5?style=flat-square&logo=linkedin&logoColor=white" alt="LinkedIn" /></a>
