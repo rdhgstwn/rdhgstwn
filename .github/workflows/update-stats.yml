@@ -1,6 +1,12 @@
 name: Update Top Languages Card
 
 on:
+  push:
+    branches:
+      - main
+    paths:
+      - "scripts/generate-language-card.mjs"
+      - ".github/workflows/update-stats.yml"
   schedule:
     # Runs daily at 00:30 UTC (07:30 WIB)
     - cron: "30 0 * * *"

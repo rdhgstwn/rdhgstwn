@@ -8,10 +8,10 @@
   </a>
 
   <p>
-    <a href="https://rdhgstwn.vercel.app"><img src="https://img.shields.io/badge/Website-rdhgstwn.vercel.app-18181B?style=flat-square&labelColor=0B0B0C" alt="Website" /></a>
-    <a href="https://webgis-tnghs-gunung-bunder-ii.vercel.app"><img src="https://img.shields.io/badge/WebGIS-Gunung_Bunder_II-18181B?style=flat-square&labelColor=0B0B0C" alt="WebGIS Gunung Bunder II" /></a>
-    <a href="https://www.linkedin.com/in/rdhgstwn"><img src="https://img.shields.io/badge/LinkedIn-rdhgstwn-18181B?style=flat-square&logo=linkedin&logoColor=white&labelColor=0B0B0C" alt="LinkedIn" /></a>
-    <a href="mailto:rdhgstwnn18@gmail.com"><img src="https://img.shields.io/badge/Email-rdhgstwnn18@gmail.com-18181B?style=flat-square&logo=gmail&logoColor=white&labelColor=0B0B0C" alt="Email" /></a>
+    <a href="https://rdhgstwn.vercel.app" title="Website (rdhgstwn.vercel.app)"><img src="./assets/icons/website.svg" alt="Website" height="28" /></a>
+    <a href="https://webgis-tnghs-gunung-bunder-ii.vercel.app" title="WebGIS Gunung Bunder II"><img src="./assets/icons/webgis.svg" alt="WebGIS" height="28" /></a>
+    <a href="https://www.linkedin.com/in/rdhgstwn" title="LinkedIn"><img src="./assets/icons/linkedin.svg" alt="LinkedIn" height="28" /></a>
+    <a href="mailto:rdhgstwnn18@gmail.com" title="Email"><img src="./assets/icons/email.svg" alt="Email" height="28" /></a>
   </p>
 </div>
 
@@ -51,11 +51,11 @@ Reusable `SKILL.md` toolkits and audit scripts for Antigravity, Claude Code, Cur
 
 | Area | Tools |
 | :--- | :--- |
-| **Web & Full-Stack** | `Next.js` `React` `TypeScript` `Laravel` `Vue 3` `Inertia.js` `Tailwind CSS` `PHP` `PostgreSQL` |
-| **GIS & Remote Sensing** | `QGIS` `ArcGIS Pro` `Google Earth Engine` `MapLibre GL` `PostGIS` `GeoPackage` `Avenza Maps` |
-| **Spatial Python & Data** | `Python` `PyQGIS` `GDAL` `GeoPandas` `Rasterio` `Shapely` `Pandas` `Scikit-learn` |
-| **Testing & Workflow** | `Playwright` `Pest` `Git` `GitHub Actions` `Vercel` `Linux` |
-| **IT Infrastructure** | `MikroTik` `UTP Cat5e/Cat6 LAN` `Hikvision & Dahua CCTV` `PC & Network Maintenance` |
+| **Web & Full-Stack** | <img src="https://img.shields.io/badge/-18181B?style=for-the-badge&logo=nextdotjs&logoColor=white" alt="Next.js" title="Next.js" /> <img src="https://img.shields.io/badge/-18181B?style=for-the-badge&logo=react&logoColor=white" alt="React" title="React" /> <img src="https://img.shields.io/badge/-18181B?style=for-the-badge&logo=typescript&logoColor=white" alt="TypeScript" title="TypeScript" /> <img src="https://img.shields.io/badge/-18181B?style=for-the-badge&logo=javascript&logoColor=white" alt="JavaScript" title="JavaScript" /> <img src="https://img.shields.io/badge/-18181B?style=for-the-badge&logo=laravel&logoColor=white" alt="Laravel" title="Laravel" /> <img src="https://img.shields.io/badge/-18181B?style=for-the-badge&logo=vuedotjs&logoColor=white" alt="Vue 3" title="Vue 3" /> <img src="https://img.shields.io/badge/-18181B?style=for-the-badge&logo=inertia&logoColor=white" alt="Inertia.js" title="Inertia.js" /> <img src="https://img.shields.io/badge/-18181B?style=for-the-badge&logo=tailwindcss&logoColor=white" alt="Tailwind CSS" title="Tailwind CSS" /> <img src="https://img.shields.io/badge/-18181B?style=for-the-badge&logo=php&logoColor=white" alt="PHP" title="PHP" /> <img src="https://img.shields.io/badge/-18181B?style=for-the-badge&logo=postgresql&logoColor=white" alt="PostgreSQL" title="PostgreSQL" /> |
+| **GIS & Remote Sensing** | <img src="https://img.shields.io/badge/-18181B?style=for-the-badge&logo=qgis&logoColor=white" alt="QGIS" title="QGIS" /> <img src="https://img.shields.io/badge/-18181B?style=for-the-badge&logo=arcgis&logoColor=white" alt="ArcGIS Pro" title="ArcGIS Pro" /> <img src="https://img.shields.io/badge/-18181B?style=for-the-badge&logo=googleearthengine&logoColor=white" alt="Google Earth Engine" title="Google Earth Engine" /> <img src="https://img.shields.io/badge/-18181B?style=for-the-badge&logo=maplibre&logoColor=white" alt="MapLibre GL" title="MapLibre GL" /> <img src="https://img.shields.io/badge/-18181B?style=for-the-badge&logo=sqlite&logoColor=white" alt="GeoPackage / SQLite" title="GeoPackage / SQLite" /> |
+| **Spatial Python & Data** | <img src="https://img.shields.io/badge/-18181B?style=for-the-badge&logo=python&logoColor=white" alt="Python" title="Python" /> <img src="https://img.shields.io/badge/-18181B?style=for-the-badge&logo=gdal&logoColor=white" alt="GDAL" title="GDAL" /> <img src="https://img.shields.io/badge/-18181B?style=for-the-badge&logo=pandas&logoColor=white" alt="Pandas" title="Pandas" /> <img src="https://img.shields.io/badge/-18181B?style=for-the-badge&logo=numpy&logoColor=white" alt="NumPy" title="NumPy" /> <img src="https://img.shields.io/badge/-18181B?style=for-the-badge&logo=scikitlearn&logoColor=white" alt="Scikit-learn" title="Scikit-learn" /> <img src="https://img.shields.io/badge/-18181B?style=for-the-badge&logo=jupyter&logoColor=white" alt="Jupyter" title="Jupyter" /> <img src="https://img.shields.io/badge/-18181B?style=for-the-badge&logo=dart&logoColor=white" alt="Dart" title="Dart" /> |
+| **Testing & Workflow** | <img src="./assets/icons/playwright.svg" alt="Playwright" title="Playwright" height="28" /> <img src="https://img.shields.io/badge/-18181B?style=for-the-badge&logo=git&logoColor=white" alt="Git" title="Git" /> <img src="https://img.shields.io/badge/-18181B?style=for-the-badge&logo=githubactions&logoColor=white" alt="GitHub Actions" title="GitHub Actions" /> <img src="https://img.shields.io/badge/-18181B?style=for-the-badge&logo=vercel&logoColor=white" alt="Vercel" title="Vercel" /> <img src="https://img.shields.io/badge/-18181B?style=for-the-badge&logo=docker&logoColor=white" alt="Docker" title="Docker" /> |
+| **IT Infrastructure** | <img src="https://img.shields.io/badge/-18181B?style=for-the-badge&logo=linux&logoColor=white" alt="Linux" title="Linux" /> <img src="https://img.shields.io/badge/-18181B?style=for-the-badge&logo=mikrotik&logoColor=white" alt="MikroTik" title="MikroTik" /> <img src="https://img.shields.io/badge/-18181B?style=for-the-badge&logo=gnubash&logoColor=white" alt="Bash" title="Bash" /> |
 
 ### Experience & Education
 

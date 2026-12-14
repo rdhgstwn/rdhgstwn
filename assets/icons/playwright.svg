@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="35" height="28" viewBox="0 0 35 28" fill="none" role="img" aria-label="Playwright">
+  <rect width="35" height="28" rx="4" fill="#18181B" />
+  <g transform="translate(9.5, 6.5)" stroke="#FFFFFF" stroke-width="1.35" stroke-linecap="round" stroke-linejoin="round">
+    <path d="M1.5 3.5c2.2-.8 4.8-.8 7 0v4.8c0 2.5-1.6 4.4-3.5 4.9-1.9-.5-3.5-2.4-3.5-4.9V3.5z" />
+    <path d="M8.5 5.2c1.8-.6 4-.6 6 0v4.3c0 2.2-1.3 3.9-3 4.3-1.2-.3-2.2-1.2-2.7-2.4" />
+    <path d="M3.7 7.2h.1M6.3 7.2h.1M3.8 9.6c.7.6 1.7.6 2.4 0" />
+  </g>
+</svg>
