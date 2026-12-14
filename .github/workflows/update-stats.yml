@@ -1,0 +1,41 @@
+name: Update Top Languages Card
+
+on:
+  schedule:
+    # Runs daily at 00:30 UTC (07:30 WIB)
+    - cron: "30 0 * * *"
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+jobs:
+  update-languages:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@v4
+
+      - name: Setup Node.js
+        uses: actions/setup-node@v4
+        with:
+          node-version: "22"
+
+      - name: Generate Light & Dark Language Cards (Public + Private)
+        env:
+          GH_USERNAME: rdhgstwn
+          # Add a Fine-Grained PAT (Contents: Read-only on All repositories) as secret STATS_TOKEN
+          GH_STATS_TOKEN: ${{ secrets.STATS_TOKEN || github.token }}
+        run: node scripts/generate-language-card.mjs
+
+      - name: Commit updated SVG cards if changed
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add assets/languages-light.svg assets/languages-dark.svg
+          if ! git diff --cached --quiet; then
+            git commit -m "chore(stats): update language breakdown cards"
+            git push
+          else
+            echo "No language stat changes detected."
+          fi
