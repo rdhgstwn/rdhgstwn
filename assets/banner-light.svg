@@ -1,0 +1,56 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 260" width="1200" height="260" fill="none" role="img" aria-label="Ridho Gustiawan - Web, GIS &amp; Infrastructure Banner (Light)">
+  <defs>
+    <clipPath id="clip-light">
+      <rect x="0.75" y="0.75" width="1198.5" height="258.5" rx="20" />
+    </clipPath>
+    <radialGradient id="halo-light" cx="78%" cy="48%" r="48%">
+      <stop offset="0%" stop-color="#E7E4DE" stop-opacity="0.9" />
+      <stop offset="100%" stop-color="#FAF9F7" stop-opacity="0" />
+    </radialGradient>
+  </defs>
+
+  <g clip-path="url(#clip-light)">
+    <rect width="1200" height="260" fill="#FAF9F7" />
+    <rect width="1200" height="260" fill="url(#halo-light)" />
+
+    <!-- Subtle Coordinate Grid -->
+    <g stroke="#0B0B0C" stroke-opacity="0.05" stroke-width="1">
+      <line x1="200" y1="0" x2="200" y2="260" />
+      <line x1="400" y1="0" x2="400" y2="260" />
+      <line x1="600" y1="0" x2="600" y2="260" />
+      <line x1="800" y1="0" x2="800" y2="260" />
+      <line x1="1000" y1="0" x2="1000" y2="260" />
+      <line x1="0" y1="86" x2="1200" y2="86" />
+      <line x1="0" y1="173" x2="1200" y2="173" />
+    </g>
+
+    <!-- Architectural Topographic Contours (Right Stage) -->
+    <g stroke="#0B0B0C" fill="none" stroke-linecap="round">
+      <path d="M 620 270 C 685 190, 765 150, 845 124 C 925 98, 995 45, 1085 16 C 1135 0, 1178 4, 1220 20" stroke-opacity="0.09" stroke-width="1.2" />
+      <path d="M 678 270 C 738 202, 812 166, 888 142 C 962 118, 1028 70, 1112 42 C 1154 28, 1190 30, 1220 44" stroke-opacity="0.14" stroke-width="1.2" />
+      <path d="M 738 270 C 792 214, 858 182, 928 160 C 998 138, 1058 96, 1136 70 C 1170 58, 1198 60, 1220 72" stroke-opacity="0.19" stroke-width="1.3" />
+      <ellipse cx="985" cy="146" rx="158" ry="76" stroke-opacity="0.14" stroke-width="1.2" stroke-dasharray="5 6" />
+      <ellipse cx="985" cy="146" rx="108" ry="52" stroke-opacity="0.22" stroke-width="1.2" />
+      <ellipse cx="985" cy="146" rx="58" ry="28" stroke-opacity="0.34" stroke-width="1.2" />
+    </g>
+
+    <!-- Location Beacon -->
+    <circle cx="985" cy="146" r="14" fill="#16A34A" fill-opacity="0.12" />
+    <circle cx="985" cy="146" r="4.5" fill="#16A34A" />
+
+    <!-- Top Coordinate Pill -->
+    <rect x="48" y="38" width="298" height="28" rx="14" fill="#F2F0EC" stroke="#0B0B0C" stroke-opacity="0.1" stroke-width="1" />
+    <circle cx="66" cy="52" r="4" fill="#16A34A" />
+    <text x="80" y="56" fill="#52504C" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="11.5" font-weight="500" letter-spacing="0.03em">6°35'42"S 106°48'22"E · BOGOR, ID</text>
+
+    <!-- Editorial Wordmark -->
+    <text x="48" y="138" fill="#0B0B0C" font-family="ui-sans-serif, -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif" font-size="48" font-weight="800" letter-spacing="-0.04em">Ridho Gustiawan</text>
+    <text x="48" y="172" fill="#52504C" font-family="ui-sans-serif, -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif" font-size="17" font-weight="500">Web Development · GIS &amp; Remote Sensing · IT Infrastructure</text>
+
+    <!-- Bottom Hairline Strip -->
+    <line x1="48" y1="204" x2="620" y2="204" stroke="#0B0B0C" stroke-opacity="0.1" stroke-width="1" />
+    <text x="48" y="228" fill="#78716C" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="12" font-weight="500">rdhgstwn.vercel.app  ·  webgis-tnghs-gunung-bunder-ii.vercel.app</text>
+  </g>
+
+  <rect x="0.75" y="0.75" width="1198.5" height="258.5" rx="20" stroke="#0B0B0C" stroke-opacity="0.12" stroke-width="1.5" />
+</svg>
