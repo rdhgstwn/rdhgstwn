@@ -12,21 +12,21 @@
   <text x="28" y="58" fill="#A8A29E" font-family="ui-sans-serif, -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif" font-size="12">Equal-weighted share and repository count across owned repositories</text>
 
   <!-- Scope Pill -->
-  <rect x="607" y="22" width="145" height="24" rx="12" fill="#131315" stroke="#242428" stroke-width="1" />
-  <circle cx="620" cy="34" r="3.5" fill="#22C55E" />
-  <text x="631" y="38" fill="#A8A29E" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="10" font-weight="600" letter-spacing="0.03em">PUBLIC REPOS (11)</text>
+  <rect x="549" y="22" width="203" height="24" rx="12" fill="#131315" stroke="#242428" stroke-width="1" />
+  <circle cx="562" cy="34" r="3.5" fill="#22C55E" />
+  <text x="573" y="38" fill="#A8A29E" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="10" font-weight="600" letter-spacing="0.03em">ALL REPOS (16 · 5 PRIVATE)</text>
 
   <!-- Stacked Language Bar -->
   <rect x="28" y="78" width="724" height="10" rx="5" fill="#131315" />
   <g clip-path="url(#bar-clip)">
-      <rect x="28" y="78" width="410" height="10" fill="#D4B106" />
-      <rect x="438" y="78" width="66" height="10" fill="#DA5B0B" />
-      <rect x="504" y="78" width="65" height="10" fill="#00B4AB" />
-      <rect x="569" y="78" width="62" height="10" fill="#3178C6" />
-      <rect x="631" y="78" width="49" height="10" fill="#3572A5" />
-      <rect x="680" y="78" width="33" height="10" fill="#563D7C" />
-      <rect x="713" y="78" width="21" height="10" fill="#E34C26" />
-      <rect x="734" y="78" width="18" height="10" fill="#78716C" />
+      <rect x="28" y="78" width="294" height="10" fill="#D4B106" />
+      <rect x="322" y="78" width="87" height="10" fill="#3178C6" />
+      <rect x="409" y="78" width="57" height="10" fill="#589632" />
+      <rect x="466" y="78" width="47" height="10" fill="#3572A5" />
+      <rect x="513" y="78" width="45" height="10" fill="#DA5B0B" />
+      <rect x="558" y="78" width="45" height="10" fill="#00B4AB" />
+      <rect x="603" y="78" width="43" height="10" fill="#563D7C" />
+      <rect x="646" y="78" width="106" height="10" fill="#78716C" />
   </g>
 
   <!-- 2-Column Breakdown -->
@@ -34,42 +34,42 @@
     <g transform="translate(28, 112)">
       <circle cx="5" cy="9" r="4.5" fill="#D4B106" />
       <text x="18" y="13" fill="#F5F4F0" font-family="ui-sans-serif, -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif" font-size="13" font-weight="600">JavaScript</text>
-      <text x="346" y="13" text-anchor="end" fill="#A8A29E" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="11.5">56.7% · 7 repos</text>
+      <text x="346" y="13" text-anchor="end" fill="#A8A29E" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="11.5">40.6% · 8 repos</text>
     </g>
     <g transform="translate(406, 112)">
-      <circle cx="5" cy="9" r="4.5" fill="#DA5B0B" />
-      <text x="18" y="13" fill="#F5F4F0" font-family="ui-sans-serif, -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif" font-size="13" font-weight="600">Jupyter Notebook</text>
-      <text x="346" y="13" text-anchor="end" fill="#A8A29E" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="11.5">9.1% · 1 repo</text>
-    </g>
-    <g transform="translate(28, 142)">
-      <circle cx="5" cy="9" r="4.5" fill="#00B4AB" />
-      <text x="18" y="13" fill="#F5F4F0" font-family="ui-sans-serif, -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif" font-size="13" font-weight="600">Dart</text>
-      <text x="346" y="13" text-anchor="end" fill="#A8A29E" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="11.5">9.0% · 1 repo</text>
-    </g>
-    <g transform="translate(406, 142)">
       <circle cx="5" cy="9" r="4.5" fill="#3178C6" />
       <text x="18" y="13" fill="#F5F4F0" font-family="ui-sans-serif, -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif" font-size="13" font-weight="600">TypeScript</text>
-      <text x="346" y="13" text-anchor="end" fill="#A8A29E" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="11.5">8.6% · 1 repo</text>
+      <text x="346" y="13" text-anchor="end" fill="#A8A29E" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="11.5">12.1% · 3 repos</text>
     </g>
-    <g transform="translate(28, 172)">
+    <g transform="translate(28, 142)">
+      <circle cx="5" cy="9" r="4.5" fill="#589632" />
+      <text x="18" y="13" fill="#F5F4F0" font-family="ui-sans-serif, -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif" font-size="13" font-weight="600">Shell</text>
+      <text x="346" y="13" text-anchor="end" fill="#A8A29E" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="11.5">7.9% · 2 repos</text>
+    </g>
+    <g transform="translate(406, 142)">
       <circle cx="5" cy="9" r="4.5" fill="#3572A5" />
       <text x="18" y="13" fill="#F5F4F0" font-family="ui-sans-serif, -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif" font-size="13" font-weight="600">Python</text>
-      <text x="346" y="13" text-anchor="end" fill="#A8A29E" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="11.5">6.7% · 1 repo</text>
+      <text x="346" y="13" text-anchor="end" fill="#A8A29E" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="11.5">6.5% · 2 repos</text>
+    </g>
+    <g transform="translate(28, 172)">
+      <circle cx="5" cy="9" r="4.5" fill="#DA5B0B" />
+      <text x="18" y="13" fill="#F5F4F0" font-family="ui-sans-serif, -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif" font-size="13" font-weight="600">Jupyter Notebook</text>
+      <text x="346" y="13" text-anchor="end" fill="#A8A29E" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="11.5">6.3% · 1 repo</text>
     </g>
     <g transform="translate(406, 172)">
-      <circle cx="5" cy="9" r="4.5" fill="#563D7C" />
-      <text x="18" y="13" fill="#F5F4F0" font-family="ui-sans-serif, -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif" font-size="13" font-weight="600">CSS</text>
-      <text x="346" y="13" text-anchor="end" fill="#A8A29E" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="11.5">4.5% · 2 repos</text>
+      <circle cx="5" cy="9" r="4.5" fill="#00B4AB" />
+      <text x="18" y="13" fill="#F5F4F0" font-family="ui-sans-serif, -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif" font-size="13" font-weight="600">Dart</text>
+      <text x="346" y="13" text-anchor="end" fill="#A8A29E" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="11.5">6.2% · 1 repo</text>
     </g>
     <g transform="translate(28, 202)">
-      <circle cx="5" cy="9" r="4.5" fill="#E34C26" />
-      <text x="18" y="13" fill="#F5F4F0" font-family="ui-sans-serif, -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif" font-size="13" font-weight="600">HTML</text>
-      <text x="346" y="13" text-anchor="end" fill="#A8A29E" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="11.5">2.9% · 1 repo</text>
+      <circle cx="5" cy="9" r="4.5" fill="#563D7C" />
+      <text x="18" y="13" fill="#F5F4F0" font-family="ui-sans-serif, -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif" font-size="13" font-weight="600">CSS</text>
+      <text x="346" y="13" text-anchor="end" fill="#A8A29E" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="11.5">5.9% · 4 repos</text>
     </g>
     <g transform="translate(406, 202)">
       <circle cx="5" cy="9" r="4.5" fill="#78716C" />
       <text x="18" y="13" fill="#F5F4F0" font-family="ui-sans-serif, -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif" font-size="13" font-weight="600">Other</text>
-      <text x="346" y="13" text-anchor="end" fill="#A8A29E" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="11.5">2.5% · 1 repo</text>
+      <text x="346" y="13" text-anchor="end" fill="#A8A29E" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="11.5">14.6% · 4 repos</text>
     </g>
 
   <!-- Hairline Footer -->
