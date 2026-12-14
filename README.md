@@ -24,7 +24,10 @@ Informatics Engineering graduate based in Bogor, Indonesia. I build web and mobi
 | :--- | :--- | :--- |
 | **Personal Website & Portfolio** | Bilingual (`EN`/`ID`) showcase, project catalog, and 116-repo open-source directory | [rdhgstwn.vercel.app](https://rdhgstwn.vercel.app) |
 | **Gunung Bunder II WebGIS** | Interactive 2D/3D tourism, lodging, and trail map for Mount Halimun Salak National Park | [webgis-tnghs-gunung-bunder-ii.vercel.app](https://webgis-tnghs-gunung-bunder-ii.vercel.app) |
-| **SpectraMap Engine** | Earth Engine app for Sentinel-2 and Landsat spectral indices with live area statistics | [ee-rdhgstwnn18.projects.earthengine.app](https://ee-rdhgstwnn18.projects.earthengine.app/view/spectramap-engine) |
+| **SpectraMap Engine** | Multi-sensor spectral engine (41 indices, Sentinel-2, Landsat 5–9 & MODIS) | [ee-rdhgstwnn18.projects.earthengine.app](https://ee-rdhgstwnn18.projects.earthengine.app/view/spectramap-engine) |
+| **Multi-Sensor LULC Classifier** | Supervised RF, GTB & SVM classifier (1984–2026) with Sentinel-2, Landsat 5–9, DEM & SAR | [ee-rdhgstwnn18.projects.earthengine.app](https://ee-rdhgstwnn18.projects.earthengine.app/view/multi-sensor-lulc-classifier) |
+| **Thermal LST Explorer** | Multi-sensor Land Surface Temperature (°C) viewer (Landsat 5–9 30m, MODIS & VIIRS 1km Day/Night) | [ee-rdhgstwnn18.projects.earthengine.app](https://ee-rdhgstwnn18.projects.earthengine.app/view/thermal-lst-explorer) |
+| **Indonesia LULC Explorer** | Multi-source Indonesia land cover explorer (1990–2026) with split-swipe comparison | [ee-rdhgstwnn18.projects.earthengine.app](https://ee-rdhgstwnn18.projects.earthengine.app/view/indonesia-lulc-explorer) |
 
 ### Selected Repositories
 
@@ -32,13 +35,12 @@ Informatics Engineering graduate based in Bogor, Indonesia. I build web and mobi
 | :--- | :--- | :--- |
 | **[webgis-tnghs-gunung-bunder-II](https://github.com/rdhgstwn/webgis-tnghs-gunung-bunder-II)** | 2D/3D WebGIS built from 2023 GPS field survey data (23 sites, 27 lodges, 15 trail waypoints) | `Next.js 16` `TypeScript` `MapLibre GL` `Tailwind CSS` |
 | **[agent-skills](https://github.com/rdhgstwn/agent-skills)** | Monorepo of 7 modular `SKILL.md` playbooks and 8 verification scripts for AI coding agents | `SKILL.md` `Python` `Bash` `Playwright` |
-| **[SpectraMap-Engine](https://github.com/rdhgstwn/SpectraMap-Engine)** | Multispectral satellite analysis dashboard with 40+ indices and automated statistics | `JavaScript` `Earth Engine API` |
-| **[Indonesia-LULC-Explorer](https://github.com/rdhgstwn/Indonesia-LULC-Explorer)** | Multi-source land cover explorer (1990-2026) combining MapBiomas, Dynamic World, Esri & ESA | `JavaScript` `Earth Engine API` |
+| **[Multi-Sensor-LULC-Classifier](https://github.com/rdhgstwn/Multi-Sensor-LULC-Classifier)** | Supervised RF, GTB & SVM classification (1984–2026) across Sentinel-2, Landsat 5–9, Copernicus DEM & Sentinel-1 SAR | `JavaScript` `Earth Engine API` |
+| **[Thermal-LST-Explorer](https://github.com/rdhgstwn/Thermal-LST-Explorer)** | Multi-sensor Land Surface Temperature (°C) explorer combining Landsat 5–9 (30m) with Day/Night MODIS & NASA VIIRS (1km) | `JavaScript` `Earth Engine API` |
+| **[SpectraMap-Engine](https://github.com/rdhgstwn/SpectraMap-Engine)** | Multi-sensor spectral engine (1984–2026) with 41 indices, custom raster calculator, Sentinel-2, Landsat 5–9 & MODIS | `JavaScript` `Earth Engine API` |
+| **[Indonesia-LULC-Explorer](https://github.com/rdhgstwn/Indonesia-LULC-Explorer)** | Multi-source Indonesia land cover explorer (1990–2026) combining MapBiomas Col 5.0, Dynamic World, Esri & ESA + FAO GAUL 2025 | `JavaScript` `Earth Engine API` |
+| **[Spatial-Distribution-Bogor](https://github.com/rdhgstwn/Spatial-Distribution-Bogor)** | Published journal companion app (JPG Vol. 13 No. 2, DOI `10.23960/jpg.v13.i2.33610`) for Bogor City (2004, 2014, 2024) | `JavaScript` `Earth Engine API` |
 | **[IT-Quiz-Apps](https://github.com/rdhgstwn/IT-Quiz-Apps)** | Offline-first cross-platform IT quiz app with Riverpod, GoRouter, auto-saved drafts, and Light/Dark themes | `Flutter` `Dart` `Riverpod` `Material 3` |
-| **[aceh-multi-hazard-vulnerability](https://github.com/rdhgstwn/aceh-multi-hazard-vulnerability)** | Region-specific AHP multi-hazard vulnerability modeling, Spearman validation, OAT & KDE across 4 Aceh regencies | `Python` `Jupyter` `Rasterio` `SciPy` |
-| **[Sentinel-2-Land-Cover-Classifier](https://github.com/rdhgstwn/Sentinel-2-Land-Cover-Classifier)** | Supervised Sentinel-2A classification (Random Forest, GTB, SVM) with accuracy metrics | `JavaScript` `Earth Engine API` |
-| **[Landsat-8-LST-Explorer](https://github.com/rdhgstwn/Landsat-8-LST-Explorer)** | Bilingual (`EN`/`ID`) Land Surface Temperature viewer with zonal statistics and export | `JavaScript` `Earth Engine API` |
-| **[Spatial-Distribution-Bogor](https://github.com/rdhgstwn/Spatial-Distribution-Bogor)** | Land use, LST, and THI dynamics in Bogor City (2004, 2014, 2024) from published study | `JavaScript` `Earth Engine API` |
 
 ### Agent Skills & Playbooks
 
