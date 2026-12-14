@@ -1,6 +1,6 @@
 #!/usr/bin/env node
 /**
- * Generates dual-theme (Light Warm Alabaster + Dark Matte Obsidian) SVG language cards
+ * Generates dual-theme (Light Pure Clean White + Dark Space Graphite) SVG language cards
  * across ALL owned GitHub repositories (Public + Private when GH_STATS_TOKEN is provided).
  *
  * Security: Never outputs private repository names or URLs; only aggregated language stats.
@@ -121,11 +121,11 @@ function escapeXml(str) {
 
 function renderCard({ items, theme }) {
   const isDark = theme === "dark";
-  const bg = isDark ? "#0A0A0B" : "#FAF9F7";
-  const surface = isDark ? "#131315" : "#F2F0EC";
-  const border = isDark ? "#242428" : "#E5E2DC";
-  const ink = isDark ? "#F5F4F0" : "#0B0B0C";
-  const muted = isDark ? "#A8A29E" : "#52504C";
+  const bg = isDark ? "#0A0A0C" : "#FFFFFF";
+  const surface = isDark ? "#161618" : "#F5F5F7";
+  const border = isDark ? "#26262A" : "#E5E5EA";
+  const ink = isDark ? "#F5F5F7" : "#1D1D1F";
+  const muted = isDark ? "#A1A1A6" : "#515154";
 
   const width = 780;
   const padX = 28;

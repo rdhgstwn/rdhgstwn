@@ -1,0 +1,24 @@
+# Dependencies & Node tooling
+node_modules/
+npm-debug.log*
+yarn-error.log*
+.pnpm-debug.log*
+
+# Secrets & environment variables
+.env
+.env.*
+!.env.example
+
+# OS & editor junk
+.DS_Store
+Thumbs.db
+*~
+*.swp
+*.swo
+.vscode/*
+!.vscode/extensions.json
+
+# Local agent & temporary files
+.agents/
+.playwright-mcp/
+tmp/

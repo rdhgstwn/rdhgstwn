@@ -1,6 +1,6 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="73" height="20" viewBox="0 0 73 20" fill="none" role="img" aria-label="Website">
-  <rect width="73" height="20" rx="3" fill="#18181B" />
-  <g transform="translate(5, 3)" stroke="#22C55E" stroke-width="1.35" stroke-linecap="round" stroke-linejoin="round">
+  <rect width="73" height="20" rx="3" fill="#1D1D1F" />
+  <g transform="translate(5, 3)" stroke="#FFFFFF" stroke-width="1.35" stroke-linecap="round" stroke-linejoin="round">
     <circle cx="7" cy="7" r="5.5" />
     <path d="M1.5 7h11" />
     <path d="M7 1.5a8.5 8.5 0 0 1 2.2 5.5A8.5 8.5 0 0 1 7 12.5a8.5 8.5 0 0 1-2.2-5.5A8.5 8.5 0 0 1 7 1.5z" />

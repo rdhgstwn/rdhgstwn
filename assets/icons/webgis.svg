@@ -1,6 +1,6 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="71" height="20" viewBox="0 0 71 20" fill="none" role="img" aria-label="WebGIS">
-  <rect width="71" height="20" rx="3" fill="#18181B" />
-  <g transform="translate(5, 3)" stroke="#22C55E" stroke-width="1.35" stroke-linecap="round" stroke-linejoin="round">
+  <rect width="71" height="20" rx="3" fill="#047857" />
+  <g transform="translate(5, 3)" stroke="#FFFFFF" stroke-width="1.35" stroke-linecap="round" stroke-linejoin="round">
     <path d="M7 12.6s4.2-3.5 4.2-6.9a4.2 4.2 0 1 0-8.4 0c0 3.4 4.2 6.9 4.2 6.9z" />
     <circle cx="7" cy="5.7" r="1.5" />
   </g>
