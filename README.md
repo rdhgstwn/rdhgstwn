@@ -8,8 +8,6 @@
   </a>
 
   <p>
-    <a href="https://rdhgstwn.vercel.app"><img src="./assets/icons/website.svg" alt="Website" height="22" /></a>
-    <a href="https://webgis-tnghs-gunung-bunder-ii.vercel.app"><img src="./assets/icons/webgis.svg" alt="WebGIS" height="22" /></a>
     <a href="https://www.linkedin.com/in/rdhgstwn"><img src="./assets/icons/linkedin.svg" alt="LinkedIn" height="22" /></a>
     <a href="mailto:rdhgstwnn18@gmail.com"><img src="https://img.shields.io/badge/Email-18181B?style=flat&logo=gmail&logoColor=EA4335" alt="Email" height="22" /></a>
   </p>
