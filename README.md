@@ -1,5 +1,5 @@
 <div align="center">
-  <a href="https://rdhgstwn.vercel.app">
+  <a href="https://rdhgstwn.my.id">
     <picture>
       <source media="(prefers-color-scheme: dark)" srcset="./assets/banner-dark.svg" />
       <source media="(prefers-color-scheme: light)" srcset="./assets/banner-light.svg" />
@@ -8,7 +8,7 @@
   </a>
 
   <p>
-    <a href="https://rdhgstwn.vercel.app"><img src="./assets/icons/website.svg" alt="Website" height="22" /></a>
+    <a href="https://rdhgstwn.my.id"><img src="./assets/icons/website.svg" alt="Website" height="22" /></a>
     <a href="https://www.linkedin.com/in/rdhgstwn"><img src="./assets/icons/linkedin.svg" alt="LinkedIn" height="22" /></a>
     <a href="mailto:rdhgstwnn18@gmail.com"><img src="https://img.shields.io/badge/Email-EA4335?style=flat&logo=gmail&logoColor=FFFFFF" alt="Email" height="22" /></a>
   </p>
@@ -22,8 +22,9 @@ Informatics Engineering graduate based in Bogor, Indonesia. I build web and mobi
 
 | Application | Description | URL |
 | :--- | :--- | :--- |
-| **Personal Website & Portfolio** | Bilingual (`EN`/`ID`) showcase, project catalog, and 116-repo open-source directory | [rdhgstwn.vercel.app](https://rdhgstwn.vercel.app) |
-| **Gunung Bunder II WebGIS** | Interactive 2D/3D tourism, lodging, and trail map for Mount Halimun Salak National Park | [webgis-tnghs-gunung-bunder-ii.vercel.app](https://webgis-tnghs-gunung-bunder-ii.vercel.app) |
+| **Personal Website & Portfolio** | Bilingual (`EN`/`ID`) showcase, project catalog, and 116-repo open-source directory | [rdhgstwn.my.id](https://rdhgstwn.my.id) |
+| **LulusCAT Exam Studio** | Web-based CAT simulation platform across CPNS SKD, RBB BUMN, Cognitive Psychotest & TOEFL ITP | [luluscat.web.id](https://luluscat.web.id) |
+| **Gunung Bunder II WebGIS** | Interactive 2D/3D tourism, lodging, and trail map for Mount Halimun Salak National Park | [webgis.rdhgstwn.my.id](https://webgis.rdhgstwn.my.id) |
 | **SpectraMap Engine** | Multi-sensor spectral engine (41 indices, Sentinel-2, Landsat 5–9 & MODIS) | [ee-rdhgstwnn18.projects.earthengine.app](https://ee-rdhgstwnn18.projects.earthengine.app/view/spectramap-engine) |
 | **Multi-Sensor LULC Classifier** | Supervised RF, GTB & SVM classifier (1984–2026) with Sentinel-2, Landsat 5–9, DEM & SAR | [ee-rdhgstwnn18.projects.earthengine.app](https://ee-rdhgstwnn18.projects.earthengine.app/view/multi-sensor-lulc-classifier) |
 | **Thermal LST Explorer** | Multi-sensor Land Surface Temperature (°C) viewer (Landsat 5–9 30m, MODIS & VIIRS 1km Day/Night) | [ee-rdhgstwnn18.projects.earthengine.app](https://ee-rdhgstwnn18.projects.earthengine.app/view/thermal-lst-explorer) |
