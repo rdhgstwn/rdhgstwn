@@ -16,14 +16,14 @@
 
 ---
 
-Informatics Engineering graduate based in Bogor, Indonesia. I build web and mobile applications, spatial analysis tools in QGIS, ArcGIS Pro, and Google Earth Engine, and maintain field network and CCTV systems.
+Informatics Engineering graduate based in Bogor, Indonesia. I build web applications, spatial analysis and WebGIS tools in QGIS, ArcGIS Pro, and Google Earth Engine, field LAN/CCTV/PABX infrastructure, and AI coding workflows.
 
 ### Live Applications
 
 | Application | Description | URL |
 | :--- | :--- | :--- |
 | **Personal Website & Portfolio** | Bilingual (`EN`/`ID`) showcase, project catalog, and 116-repo open-source directory | [rdhgstwn.my.id](https://rdhgstwn.my.id) |
-| **LulusCAT Exam Studio** | Web-based CAT simulation platform across CPNS SKD, RBB BUMN, Cognitive Psychotest & TOEFL ITP | [luluscat.web.id](https://luluscat.web.id) |
+| **LulusCAT Exam Studio** | Web-based CAT simulation studio (12 batches, 1,080+ questions, passing-grade scoring & vector PDF score sheets) | [luluscat.web.id](https://luluscat.web.id) |
 | **Gunung Bunder II WebGIS** | Interactive 2D/3D tourism, lodging, and trail map for Mount Halimun Salak National Park | [webgis.rdhgstwn.my.id](https://webgis.rdhgstwn.my.id) |
 | **SpectraMap Engine** | Multi-sensor spectral engine (41 indices, Sentinel-2, Landsat 5–9 & MODIS) | [ee-rdhgstwnn18.projects.earthengine.app](https://ee-rdhgstwnn18.projects.earthengine.app/view/spectramap-engine) |
 | **Multi-Sensor LULC Classifier** | Supervised RF, GTB & SVM classifier (1984–2026) with Sentinel-2, Landsat 5–9, DEM & SAR | [ee-rdhgstwnn18.projects.earthengine.app](https://ee-rdhgstwnn18.projects.earthengine.app/view/multi-sensor-lulc-classifier) |
@@ -35,7 +35,7 @@ Informatics Engineering graduate based in Bogor, Indonesia. I build web and mobi
 | Repository | Scope | Stack |
 | :--- | :--- | :--- |
 | **[webgis-tnghs-gunung-bunder-II](https://github.com/rdhgstwn/webgis-tnghs-gunung-bunder-II)** | 2D/3D WebGIS built from 2023 GPS field survey data (23 sites, 27 lodges, 15 trail waypoints) | `Next.js 16` `TypeScript` `MapLibre GL` `Tailwind CSS` |
-| **[agent-skills](https://github.com/rdhgstwn/agent-skills)** | Monorepo of 7 modular `SKILL.md` playbooks and 8 verification scripts for AI coding agents | `SKILL.md` `Python` `Bash` `Playwright` |
+| **[agent-skills](https://github.com/rdhgstwn/agent-skills)** | Monorepo of 14 compact, zero-overlap `SKILL.md` playbooks and deterministic CLI verification scripts for AI coding agents | `SKILL.md` `Node.js` `Python` `Bash` `Playwright` |
 | **[Multi-Sensor-LULC-Classifier](https://github.com/rdhgstwn/Multi-Sensor-LULC-Classifier)** | Supervised RF, GTB & SVM classification (1984–2026) across Sentinel-2, Landsat 5–9, Copernicus DEM & Sentinel-1 SAR | `JavaScript` `Earth Engine API` |
 | **[Thermal-LST-Explorer](https://github.com/rdhgstwn/Thermal-LST-Explorer)** | Multi-sensor Land Surface Temperature (°C) explorer combining Landsat 5–9 (30m) with Day/Night MODIS & NASA VIIRS (1km) | `JavaScript` `Earth Engine API` |
 | **[SpectraMap-Engine](https://github.com/rdhgstwn/SpectraMap-Engine)** | Multi-sensor spectral engine (1984–2026) with 41 indices, custom raster calculator, Sentinel-2, Landsat 5–9 & MODIS | `JavaScript` `Earth Engine API` |
@@ -45,11 +45,11 @@ Informatics Engineering graduate based in Bogor, Indonesia. I build web and mobi
 
 ### Agent Skills & Playbooks
 
-All 7 reusable `SKILL.md` playbooks and deterministic audit scripts live in **[rdhgstwn/agent-skills](https://github.com/rdhgstwn/agent-skills)** (`npx skills add rdhgstwn/agent-skills`) for Antigravity, Claude Code, Cursor, and Gemini CLI:
+All 14 compact, zero-overlap `SKILL.md` playbooks and deterministic audit scripts live in **[rdhgstwn/agent-skills](https://github.com/rdhgstwn/agent-skills)** (`npx skills add rdhgstwn/agent-skills`) for Antigravity, Claude Code, Cursor, and Gemini CLI:
 
-- **[fullstack-project-blueprint](https://github.com/rdhgstwn/agent-skills/tree/main/skills/fullstack-project-blueprint)** & **[web-deploy-ops](https://github.com/rdhgstwn/agent-skills/tree/main/skills/web-deploy-ops)** & **[figcraft-design](https://github.com/rdhgstwn/agent-skills/tree/main/skills/figcraft-design)**: 6-stage web delivery (`Next.js + TS`, `Laravel + Vue 3`), visual canvas handoff, 4-viewport Firefox QA, and Free/VPS release SOP.
-- **[qgis-gis-workflow](https://github.com/rdhgstwn/agent-skills/tree/main/skills/qgis-gis-workflow)**: QGIS (MCP and standalone), GEE, Indonesia UTM CRS, cartography, and WebGIS handoff SOP with `inspect_gpkg.py` and `audit_excel_outputs.py`.
-- **[mobile-app-blueprint](https://github.com/rdhgstwn/agent-skills/tree/main/skills/mobile-app-blueprint)**, **[document-writing-suite](https://github.com/rdhgstwn/agent-skills/tree/main/skills/document-writing-suite)** & **[stop-slop-id](https://github.com/rdhgstwn/agent-skills/tree/main/skills/stop-slop-id)**: Flutter clean architecture + OWASP MASVS, LaTeX/DOCX/XLSX document production, and bilingual `EN`/`ID` prose & UI microcopy cleanup.
+- **Web, 3D & Design:** **[web-stack](https://github.com/rdhgstwn/agent-skills/tree/main/skills/web-stack)**, **[web-craft](https://github.com/rdhgstwn/agent-skills/tree/main/skills/web-craft)**, **[web-3d](https://github.com/rdhgstwn/agent-skills/tree/main/skills/web-3d)** & **[figcraft](https://github.com/rdhgstwn/agent-skills/tree/main/skills/figcraft)** — Next.js/Laravel/Astro delivery, 6 layout archetypes, WebGL/R3F, SVG asset/OG generator, and 4-viewport Firefox QA.
+- **GIS, Data & Infrastructure:** **[gis-spatial](https://github.com/rdhgstwn/agent-skills/tree/main/skills/gis-spatial)**, **[python-ops](https://github.com/rdhgstwn/agent-skills/tree/main/skills/python-ops)**, **[db-core](https://github.com/rdhgstwn/agent-skills/tree/main/skills/db-core)**, **[app-security](https://github.com/rdhgstwn/agent-skills/tree/main/skills/app-security)** & **[deploy-ops](https://github.com/rdhgstwn/agent-skills/tree/main/skills/deploy-ops)** — QGIS CLI & GEE workflows, FastAPI/GeoPandas, PostgreSQL/PostGIS, OWASP & UU PDP security gates, and VPS/cloud release SOPs.
+- **Product, Growth, Mobile & Docs:** **[product-ops](https://github.com/rdhgstwn/agent-skills/tree/main/skills/product-ops)**, **[growth-seo](https://github.com/rdhgstwn/agent-skills/tree/main/skills/growth-seo)**, **[mobile-flutter](https://github.com/rdhgstwn/agent-skills/tree/main/skills/mobile-flutter)**, **[doc-studio](https://github.com/rdhgstwn/agent-skills/tree/main/skills/doc-studio)** & **[clean-copy](https://github.com/rdhgstwn/agent-skills/tree/main/skills/clean-copy)** — PRD/UAT workflows, Technical SEO & AI GEO (`llms.txt`), Flutter Riverpod architecture, LaTeX/DOCX/XLSX authoring, and bilingual `EN`/`ID` prose & UI microcopy cleanup.
 
 ### Stack
 
