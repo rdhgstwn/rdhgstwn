@@ -14,12 +14,12 @@
   <!-- Stacked Language Bar -->
   <rect x="28" y="76" width="724" height="10" rx="5" fill="#F5F5F7" />
   <g clip-path="url(#bar-clip)">
-      <rect x="28" y="76" width="249" height="10" fill="#D4B106" />
-      <rect x="277" y="76" width="127" height="10" fill="#3178C6" />
-      <rect x="404" y="76" width="99" height="10" fill="#3572A5" />
-      <rect x="503" y="76" width="48" height="10" fill="#DA5B0B" />
-      <rect x="551" y="76" width="46" height="10" fill="#589632" />
-      <rect x="597" y="76" width="43" height="10" fill="#E34C26" />
+      <rect x="28" y="76" width="250" height="10" fill="#D4B106" />
+      <rect x="278" y="76" width="127" height="10" fill="#3178C6" />
+      <rect x="405" y="76" width="99" height="10" fill="#3572A5" />
+      <rect x="504" y="76" width="48" height="10" fill="#DA5B0B" />
+      <rect x="552" y="76" width="46" height="10" fill="#589632" />
+      <rect x="598" y="76" width="42" height="10" fill="#E34C26" />
       <rect x="640" y="76" width="32" height="10" fill="#563D7C" />
       <rect x="672" y="76" width="31" height="10" fill="#00B4AB" />
       <rect x="703" y="76" width="19" height="10" fill="#78716C" />
